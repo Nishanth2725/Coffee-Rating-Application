@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://coffeeratingapplication.onrender.com/">
+  <a href="https://coffee-rating-application-uz0o.onrender.com">
     <img src="https://img.shields.io/badge/☕_EXPLORE_LIVE_APP-BREWVote-8B4513?style=for-the-badge&labelColor=2B160C" alt="Explore BrewVote Live Application">
   </a>
 </p>

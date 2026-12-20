@@ -234,29 +234,6 @@ The checks cover:
 
 *Run the checker successfully before marking the tests as passed.*
 
-## 🌐 Live Deployment
-
-<p align="center">
-  <a href="https://coffeeratingapplication.onrender.com/">
-    <img src="https://img.shields.io/badge/☕_BREWVote-LIVE_ON_RENDER-8B4513?style=for-the-badge&labelColor=2B160C" alt="BrewVote Live on Render">
-  </a>
-</p>
-
-<p align="center">
-  ### ☕ Ready to discover your favourite brew?
-  **Explore six coffee varieties, cast your vote and watch the leaderboard!**
-</p>
-
-<p align="center">
-  <a href="https://coffeeratingapplication.onrender.com/">
-    <img src="https://img.shields.io/badge/🚀_LAUNCH_BREWVote-CLICK_HERE-DAA520?style=for-the-badge&labelColor=3B2115" alt="Launch BrewVote">
-  </a>
-</p>
-
-**Live Application:** https://coffeeratingapplication.onrender.com/
-
-**GitHub Repository:** https://github.com/Hariezwar/CoffeeRatingApplication
-
 ## 🔮 Future Enhancements
 
 - User authentication and personalized voting.
@@ -274,9 +251,9 @@ The checks cover:
 
 **Project Name:** BrewVote – Coffee Rating Studio
 
-**Developer:** Hariezwar U
+**Developer:** Nishanth S
 
-**GitHub:** [Hariezwar](https://github.com/Hariezwar)
+**GitHub:** (https://github.com/Nishanth2725)
 
 ## 📜 License
 

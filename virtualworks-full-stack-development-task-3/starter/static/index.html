@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BrewVote – Coffee Rating Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">☕</span>
+        <div>
+          <h1>BrewVote – Coffee Rating Studio</h1>
+          <p class="tagline">Discover. Vote. Celebrate Your Favourite Brew.</p>
+        </div>
+      </div>
+      <div class="total-pill" id="total-votes" aria-live="polite">0 total votes</div>
+    </div>
+  </header>
+
+  <main class="container">
+    <p id="message" class="message" role="status" aria-live="polite"></p>
+
+    <section class="leaderboard-section" aria-labelledby="leaderboard-heading">
+      <div class="section-head">
+        <h2 id="leaderboard-heading">Live Leaderboard</h2>
+        <span class="section-sub">Ranked by community votes</span>
+      </div>
+      <ol id="leaderboard" class="leaderboard-list"></ol>
+    </section>
+
+    <section class="cards-section" aria-labelledby="varieties-heading">
+      <div class="section-head">
+        <h2 id="varieties-heading">Coffee Varieties</h2>
+        <span class="section-sub">Tap Vote to support your favourite</span>
+      </div>
+      <ol id="items" class="items"></ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>BrewVote – Coffee Rating Studio &middot; VirtualWorks Full Stack Development Internship (Task 3)</p>
+    </div>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
